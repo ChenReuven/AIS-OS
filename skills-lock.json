@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "transcript": {
+      "source": "ZeroPointRepo/youtube-skills",
+      "sourceType": "github",
+      "skillPath": "skills/transcript/SKILL.md",
+      "computedHash": "048bbde29bb19fc8ad358f677db96b9fe2bbd5a264c1dc20891c00c0e4cea863"
+    }
+  }
+}
