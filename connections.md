@@ -8,7 +8,7 @@ Registry of every system your AIOS can reach. Filled by `/onboard` from Q4-Q7 an
 | 2 | Customer interactions | Gmail, LinkedIn, WhatsApp | not yet connected | — | — |
 | 3 | Calendar | Google Calendar | not yet connected | — | — |
 | 4 | Communication | Gmail, LinkedIn, Twitter/X, Facebook, WhatsApp | not yet connected | — | — |
-| 5 | Project / task tracking | Todoist, Trello | not yet connected | — | — |
+| 5 | Project / task tracking | Todoist, Trello | `td` CLI + Cursor skill | API token (keychain) | 2026-06-21 |
 | 6 | Meeting intelligence | (none identified) | not yet connected | — | — |
 | 7 | Knowledge / files | Google Drive | not yet connected | — | — |
 
