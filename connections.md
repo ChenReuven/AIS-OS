@@ -8,7 +8,7 @@ Registry of every system your AIOS can reach. Filled by `/onboard` from Q4-Q7 an
 | 2 | Customer interactions | Gmail, LinkedIn, WhatsApp | not yet connected | — | — |
 | 3 | Calendar | Google Calendar | not yet connected | — | — |
 | 4 | Communication | Gmail, LinkedIn, Twitter/X, Facebook, WhatsApp | not yet connected | — | — |
-| 5 | Project / task tracking | Todoist, Trello | `td` CLI + Cursor skill | API token (keychain) | 2026-06-21 |
+| 5 | Project / task tracking | Todoist, Trello | `td` CLI ([@doist/todoist-cli](https://github.com/Doist/todoist-cli)) + Cursor skill at `~/.cursor/skills/todoist-cli/` | OAuth via `td auth login` → macOS Keychain (chen.rvn@gmail.com) | 2026-06-22 |
 | 6 | Meeting intelligence | (none identified) | not yet connected | — | — |
 | 7 | Knowledge / files | Google Drive | not yet connected | — | — |
 
